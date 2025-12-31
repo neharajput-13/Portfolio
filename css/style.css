@@ -1,0 +1,190 @@
+*{
+    margin:  0;
+    padding: 0;
+}
+
+
+
+body{
+
+  background-image: url('../img/abstract-soft-glow-background-4k-uhd_464478-723.avif');
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  height: 98vh;                
+  margin: 0;
+  color:white ;
+}
+
+nav{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color:rgb(2, 106, 106);
+}
+
+nav ul{
+    display: flex;
+    justify-content:center ;
+}
+nav ul li{
+    list-style: none;
+    margin: 0 30px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+nav ul li a:hover{
+    color:red;
+    font-size: 1.01rem;
+}
+
+main hr{
+    border:0;
+    background:#9c97f1;
+    height:1.2px;
+    margin:40px 84px;
+}
+
+.left{
+    font-size: 2rem;
+}
+
+.firstSection{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 120px  0;
+}
+
+.firstSection >div{
+    margin:105px;
+    width:30%
+}
+
+.leftSection{
+    font-size: 5rem;
+}
+
+.leftSection .btn{
+   padding: 20px;
+   background-color: #022555;
+   color: white;
+   border: 5px solid white;
+   border-radius: 9px;
+   font-size: 20px;
+   cursor: pointer;
+}
+
+.rightSection img{
+    width:105%;
+    margin:50px;
+}
+.purple{
+    color:chartreuse;
+}
+.hello{
+    color: chartreuse;
+}
+
+#element{
+    color:darkorange;
+}
+
+.text-red{
+    color:red;
+    font-size: 1.2rem;
+}
+
+.secondSection{
+   width: 90vw;
+   margin: auto; 
+   height:90vh;
+   background-color:black;
+}
+
+.secondSection h1{
+    color:aquamarine;
+    font-size: 5rem;
+    
+}
+
+.secondSection .box{
+    background: purple;
+    border: 2px solid red;
+    width:  86vw;
+    height: 2px;
+    margin: 56px 0;
+    display: flex;
+    
+}
+
+.secondSection .vertical{
+    height: 100px;
+    width: 1px;
+    background-color: black;
+    margin:0 150px;
+}
+
+.image-top{
+   width: 60px;
+   position: relative;
+   margin-top: -100px;
+   margin-left: -30px;
+
+}
+.vertical-title{
+    position: relative;
+    margin-top: 80px;
+    width:170px;
+    color:white;
+    font-size: 25px;
+}
+
+.vertical-desc{
+    position: relative;
+   margin-top: 20px;
+   color:blue;
+   width: 180px;
+   font-size: 15px ;
+
+}
+.footer{
+    background-color:#0e0e1a ;
+}
+
+.footer{
+    display: flex;
+    padding: 180px 125px;
+    justify-content: space-evenly;
+}
+
+.footer ul{
+    list-style: none;
+    font-size: 20px;
+}
+
+.footer>div{
+   width: 226px; 
+}
+footer .footer-links img{
+    width: 40px;
+    height: 40px;
+}
+
+footer .footer-rights{
+    text-align: center;
+    color: gray;
+    padding: 12px 0;
+
+}
+
+
+
+
+
